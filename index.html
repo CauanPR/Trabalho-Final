@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+    <head>
+         <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Trabalho Final</title>
+        <link rel="stylesheet" href="styles.css">
+        <style>
+            #head{
+                font-weight: bolder;
+                font-size: 4.5em;
+                background-color: orange;
+                text-align: center;
+                width: 100%;
+                padding: 20px;
+                 border: 3px solid black;
+                 border-collapse: collapse;
+                 position:absolute;
+            }
+            #navegacao div:hover{
+                background-color: aquamarine;
+                color: white;
+                border-bottom: 5px solid black;
+            }
+            #navegacao{
+                font-weight: bold;
+                font-size: 20%;
+                background-color: orange;
+                border-color: black;
+                border-collapse: collapse;
+                display:flex;
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: space-around;
+                align-items: center;
+                position: absolute;
+            }
+            #navegacao div{
+                padding: 10px;
+                border: 3px solid black;
+                width: 100px;
+                text-align: center;
+            }
+            #main{
+                margin-top: 100px;
+            }
+            #sobremim{
+                border: 3px solid orange;
+                 margin: 20px;
+                 padding: 10px;
+                 border-radius: 8px;
+                 display: flex;
+                 flex-direction: row;
+                 flex-wrap: wrap;
+                 justify-content: space-around;
+                 align-items: center;
+                 gap: 20px;
+                 box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.5);
+            }
+           .img{
+                width: 300px;
+                height: 300px;
+                border-radius: 50%;
+                border: 3px solid black;
+                display: flex;
+                justify-content: center;
+                align-items: flex-start;
+            }
+            #sobremim p{
+                font-size: 2.5em;
+                text-align: justify;
+                margin: 20px;
+                display:flex;
+                flex-direction: column;
+            }
+            #formacao{
+                border: 3px solid orange;
+                 margin: 20px;
+                 padding: 10px;
+                 border-radius: 8px;
+                 display: grid;
+                    grid-template-columns: repeat(2, 1fr);
+                    grid-gap: 20px;
+                    grid-template-rows: repeat(2, 1fr);
+                    justify-items: space-evenly;
+                    align-items: center;   
+            }
+        </style>
+    </head>
+    <body>
+        <header id="head">
+        <strong> Portfolio</strong>
+            <nav id="navegacao">
+                <div>
+                    <a href="index.html"> Home</a>
+                </div>
+                <div>
+                    <a href="pagina2.html"> Extra</a>
+                </div>
+                <div>
+                    <a href="pagina3.html"> Contato</a>
+                </div>
+            </nav>
+        </header>
+        <main id="main">
+        <section id="sobremim">
+            <div class="img">
+                <img src="carabonito.png"
+                alt="Cara Bonito">
+            </div>
+            <p> <strong>Olá, meu nome é Cauan Araújo Goulart</strong>, tenho 17 anos,
+                 moro na cidade de Rolândia - PR
+                estou atualmente cursando meu  primeiro ano de Engenharia de Software, 
+                este é meu primeiro projeto de desenvolvimento Web,
+                 espero que goste!</p>
+        </section>
+        <section id="formacao">
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+
+        </section>
+        </main>
+    </body>
+</html>
