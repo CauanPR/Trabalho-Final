@@ -162,4 +162,5 @@ body {
             @media (max-width: 600px) {
     #head strong { font-size: 2rem; }
     #navegacao a { padding: 8px 16px; }
+     #titulo-formacao { font-size: 1.6rem; }
 }
