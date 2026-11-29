@@ -27,6 +27,47 @@ body {
                  border: 3px solid black;
                  position:relative;
             }
+                    #head strong {
+    display: block;
+    font-size: 3rem;
+    padding: 20px 0 10px;
+}
+          #navegacao {
+    font-size: 1rem;          
+    background-color: orange;
+    width: 100%;
+}
+
+#navegacao ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+}
+
+#navegacao a {
+    display: block;
+    padding: 10px 24px;
+    color: black;
+    text-decoration: none;   
+    font-weight: bold;
+    border-radius: 6px;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+#navegacao a:hover,
+#navegacao a:focus-visible {
+    background-color: aquamarine;
+    transform: translateY(-2px);
+}
+
+#navegacao a[aria-current="page"] {
+    background-color: black;
+    color: orange;
+    transform: none;
+}
             #contatos {
                 display:grid;
                 grid-template-columns: repeat(3, 1fr);
