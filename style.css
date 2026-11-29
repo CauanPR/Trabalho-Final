@@ -83,13 +83,20 @@ body {
            .img{
                 width: 300px;
                 height: 300px;
+                flex-shrink: 0;
                 border-radius: 50%;
                 border: 3px solid black;
+                overflow: hidden;
                 display: flex;
                 justify-content: center;
                 align-items: center;
                 margin:0px;
             }
+            .img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;         
+}
             #sobremim p{
                 font-size: 2.5em;
                 text-align: justify;
@@ -117,7 +124,6 @@ body {
                  display: grid;
                     grid-template-columns: repeat(2, 1fr);
                     grid-gap: 20px;
-                    grid-template-rows: repeat(2, 1fr);
                     align-items: center;   
             }
             .Estudos{
@@ -144,6 +150,9 @@ body {
             }
             #base{
                 grid-column: 1 / span 2;
+                 flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: wrap;
             }
             #footer{
                 background-color: orange;
@@ -163,4 +172,14 @@ body {
     #head strong { font-size: 2rem; }
     #navegacao a { padding: 8px 16px; }
      #titulo-formacao { font-size: 1.6rem; }
+       #formacao {
+        grid-template-columns: 1fr;
+    }
+    #base {
+        grid-column: auto;
+    }
+    .img {
+        width: 220px;
+        height: 220px;
+    }
 }
