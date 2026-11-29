@@ -97,6 +97,18 @@ body {
                 display:flex;
                 flex-direction: column;
             }
+            #titulo-formacao {
+    background-color: orange;
+    color: black;
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: bolder;
+    padding: 15px;
+    margin: 40px 20px 20px;      
+    border: 3px solid black;
+    border-radius: 8px;
+    box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.5);
+}
             #formacao{
                 border: 3px solid orange;
                  margin: 20px;
