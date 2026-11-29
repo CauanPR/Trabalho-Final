@@ -45,9 +45,6 @@ body {
                 position: relative;
                 width: 100%;
             }
-            #main{
-                margin-top: 100px;
-            }
             #sobremim{
                 border: 3px solid orange;
                  padding: 10px;

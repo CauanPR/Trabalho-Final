@@ -1,0 +1,29 @@
+*{
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+            html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+#main {
+    flex: 1;
+    margin-top: 100px;  
+}
+  #head{
+                font-weight: bolder;
+                font-size: 4.5em;
+                background-color: orange;
+                text-align: center;
+                width: 100%;
+                padding: 20px;
+                 border: 3px solid black;
+                 position:relative;
+            }
