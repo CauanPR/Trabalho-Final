@@ -34,6 +34,7 @@
                 justify-content: space-around;
                 align-items: center;
                 position: absolute;
+                width: 100%;
             }
             #navegacao div{
                 padding: 10px;
@@ -46,7 +47,7 @@
             }
             #sobremim{
                 border: 3px solid orange;
-                 margin: 20px;
+                 margin: 100px;
                  padding: 10px;
                  border-radius: 8px;
                  display: flex;
@@ -85,6 +86,32 @@
                     justify-items: space-evenly;
                     align-items: center;   
             }
+            .Estudos{
+                border: 3px solid orange;
+                padding: 10px;
+                border-radius: 8px;
+                box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.5);
+            }
+            .Estudos h1{
+                text-align: center;
+                font-size: 2em;
+            }
+            .Estudos p{
+                font-size: 1.5em;
+                text-align: justify;
+            }
+            #base{
+                grid-column: 1 / span 2;
+            }
+            #footer{
+                background-color: orange;
+                text-align: center;
+                padding: 10px;
+                border-top: 3px solid black;
+                position: absolute;
+                bottom: 0;
+                width: 100%;
+            }
         </style>
     </head>
     <body>
@@ -115,12 +142,36 @@
                  espero que goste!</p>
         </section>
         <section id="formacao">
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-
+            <div class="Estudos">
+                <div class="img">
+                    <img src="unifil.png" alt="Unifil">
+                </div>
+                <h1>Atualmente</h1>
+                <p> Atualmente estou cursando o primeiro ano de Engenharia de Software na Unifil,
+                    estou gostando muito do curso e espero me formar em 2029.
+                </p>
+            </div>
+            <div class="Estudos">
+                <h1>Ensino Médio</h1>
+                <div class="img">
+                    <img src="EM.png" alt="Ensino Médio"></div>
+                <p> Terminei meu ensino médio em 2025 na mesma escola que cursei o fundamental.
+                    Não fui aluno honorário nem mesmo o destaque da turma ,
+                    mas me formei e passei no vestibular da Unifil
+                </p>
+            </div>
+            <div class="Estudos" id="base">
+                <div class="img">
+                    <img src="alfaomega.png" alt="Colégio Alfa e Ômega">
+                </div>
+                <h1> Ensino Fundamental</h1>
+                <p> Estudei no Colégio Alfa e Ômega por 10 anos, 
+                    lá aprendi muito sobre diversas áreas do conhecimento.</p>
+            </div>
         </section>
+        <footer id="footer">
+            <p>© 2026 Cauan Araújo Goulart. Todos os direitos reservados.</p>
+        </footer>
         </main>
     </body>
 </html>
