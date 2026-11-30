@@ -140,9 +140,102 @@ body {
     font-size: 1.5rem;
     margin-bottom: 8px;
 }
-#formulario{
-    border: 3px solid orange;
+#formulario {
+    max-width: 600px;
+    margin: 20px auto;
     padding: 20px;
+}
+
+#titulo-form {
+    background-color: orange;
+    text-align: center;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 3px solid black;
+    border-radius: 8px;
+}
+
+#form-interesses {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    background-color: #fffaf0;
+    border: 3px solid orange;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    border: none;
+}
+
+#form-interesses label {
+    font-weight: bold;
+}
+
+#form-interesses legend {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+#form-interesses input[type="text"] {
+    padding: 10px;
+    border: 2px solid orange;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+#form-interesses input[type="text"]:focus {
+    outline: 3px solid aquamarine;
+}
+
+.opcao {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: normal ;
+    cursor: pointer;
+}
+
+.opcao input {
+    width: 18px;
+    height: 18px;
+    accent-color: orange;
+}
+
+#campo-outros {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+#campo-outros[hidden] {
+    display: none;           
+}
+
+#form-interesses button {
+    padding: 12px;
+    background-color: orange;
+    color: black;
+    font-family: inherit;
+    font-weight: bold;
+    font-size: 1rem;
+    border: 3px solid black;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+#form-interesses button:hover,
+#form-interesses button:focus-visible {
+    background-color: aquamarine;
+    transform: translateY(-2px);
 }
 #footer{
                 background-color: orange;

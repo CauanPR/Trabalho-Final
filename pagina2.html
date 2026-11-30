@@ -68,23 +68,44 @@
             </div>
              </div>
         </section>
-        <section id="formulario">
-            <form id="formulario">
-<label for="Nome"> Nome</label>
-<input type="text" id="Nome" name="NomedoUsuario" value="Nome" 
-placeholder="PrimeiroNome SegundoNome" required autofocus><br>
-<label for="Interesses"> Interesses</label>
-<input type="checkbox" id="jogar" name="Jogos" value="Jogar" checked>
-<label for="jogar"> Jogar</label><br>
-<input type="checkbox" id="instrumento" name="Instrumento" value="Instrumento">
-<label for="instrumento"> Instrumento</label><br>
-<input type="checkbox" id="esportes" name="Esporte" value="esporte">
-<label for="esportes"> Esportes</label><br>
-<input type="checkbox" id="leitura" name="Ler" value="livros">
-<label for="leitura"> Ler </label><br>
-<input type="checkbox" id="Outros" name="Outros" value="outros" checked>
-<label for="Outros"> Outros </label>
-            </form>
+  <section id="formulario">
+    <h2 id="titulo-form">Fale sobre você</h2>
+
+    <form id="form-interesses">
+        <div class="campo">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" required>
+        </div>
+
+        <fieldset class="campo">
+            <legend>Seus interesses</legend>
+
+            <label class="opcao">
+                <input type="checkbox" name="interesses" value="violao"> Violão
+            </label>
+            <label class="opcao">
+                <input type="checkbox" name="interesses" value="jogos"> Jogos
+            </label>
+            <label class="opcao">
+                <input type="checkbox" name="interesses" value="livros"> Livros
+            </label>
+            <label class="opcao">
+                <input type="checkbox" name="interesses" value="futebol"> Futebol
+            </label>
+            <label class="opcao">
+                <input type="checkbox" id="check-outros" name="interesses" value="outros"> Outros
+            </label>
+
+            <div id="campo-outros" hidden>
+                <label for="outros-texto">Quais outros interesses?</label>
+                <input type="text" id="outros-texto" name="outros_texto"
+                       placeholder="Ex.: desenho, culinária...">
+            </div>
+        </fieldset>
+        <button type="submit">Enviar</button>
+        <p id="mensagem" role="status"></p>
+    </form>
+</section>
         </section>
 </main>
  <footer id="footer">
