@@ -96,6 +96,16 @@ body {
                 border: 2px solid;
                 border-color:blue;
             }
+            #contatogithub{
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 10px;
+                border-radius: 5px;
+                padding: 10px;
+                border: 2px solid;
+                border-color:black;
+            }
             .img{
                 width: 300px;
                 height: 300px;
