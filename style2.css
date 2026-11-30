@@ -10,7 +10,7 @@
 body {
     display: flex;
     flex-direction: column;
-    min-height: 100vh;
+    min-height: 100dvh;
     font-family: 'Roboto Mono', monospace;
        animation: entrar-pagina 0.4s ease-out;
 }
@@ -42,7 +42,7 @@ body.saindo {
             }
             #head strong {
     display: block;
-    font-size: 3rem;
+     font-size: clamp(2rem, 6vw, 3rem);
     padding: 20px 0 10px;
 }
           #navegacao {
@@ -75,6 +75,10 @@ body.saindo {
     background-color: aquamarine;
     transform: translateY(-2px);
 }
+  #navegacao a:hover {
+        background-color: aquamarine;
+        transform: translateY(-2px);
+    }
 
 #navegacao a[aria-current="page"] {
     background-color: black;
@@ -85,7 +89,7 @@ body.saindo {
  background-color: orange;
     color: black;
     text-align: center;
-    font-size: 2.5rem;
+    font-size: clamp(1.5rem, 5vw, 2.5rem);
     font-weight: bolder;
     padding: 15px;
     max-width: 1100px;
@@ -96,7 +100,7 @@ body.saindo {
 }
 #card {
   display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
     gap: 24px;
     max-width: 1100px;
     margin: 0 auto;
@@ -149,6 +153,8 @@ body.saindo {
                 align-items: center;
                 padding: 10px;
                 line-height: 1.6;
+                text-align: center;
+               overflow-wrap: anywhere;
 }
 .descricao h3 {
     font-size: 1.5rem;
@@ -220,6 +226,7 @@ body.saindo {
     width: 18px;
     height: 18px;
     accent-color: orange;
+    padding: 6px 0;
 }
 
 #campo-outros {
@@ -268,10 +275,18 @@ body.saindo {
             @media (max-width: 600px) {
     #head strong { font-size: 2rem; }
     #navegacao a { padding: 8px 16px; }
-    #titulo-Interesses { font-size: 1.6rem; }
-    #card { grid-template-columns: 1fr; }
+    #titulo-Interesses { font-size: 1.6rem; margin: 20px 16px auto auto; }
+    #card { padding: 16px; }
+    #formulario { padding: 12px; }
+    #form-interesses { padding: 16px; }
 }
 @media (prefers-reduced-motion: reduce) {
     body, #main { animation: none; }
     body.saindo { transition: none; }
+}
+@media (hover: hover) {
+    .interesses:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    }
 }
